@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.backup
+
+# Variable files
+terraform.tfvars
+*.auto.tfvars
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
